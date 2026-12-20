@@ -1,0 +1,831 @@
+[
+ {
+  "day": 1,
+  "topic": "Advanced Arrays & Complexity",
+  "concepts": "Prefix/suffix sums; Kadane’s algorithm; subarrays; majority element; time and space complexity",
+  "impl": "list; enumerate; prefix lists",
+  "demo": "Compare brute-force and linear-time approaches",
+  "assign": "Maximum subarray; pivot index; product except self; majority element; stock profit",
+  "target": 8,
+  "range": "8–10",
+  "hours": 6,
+  "problems": [
+   {
+    "id": 53,
+    "title": "Maximum Subarray",
+    "slug": "maximum-subarray",
+    "difficulty": "M"
+   },
+   {
+    "id": 238,
+    "title": "Product of Array Except Self",
+    "slug": "product-of-array-except-self",
+    "difficulty": "M"
+   },
+   {
+    "id": 169,
+    "title": "Majority Element",
+    "slug": "majority-element",
+    "difficulty": "E"
+   },
+   {
+    "id": 724,
+    "title": "Find Pivot Index",
+    "slug": "find-pivot-index",
+    "difficulty": "E"
+   },
+   {
+    "id": 121,
+    "title": "Best Time to Buy and Sell Stock",
+    "slug": "best-time-to-buy-and-sell-stock",
+    "difficulty": "E"
+   }
+  ],
+  "learn": {
+   "lessons": [
+    [
+     "Kadane's algorithm",
+     "https://neetcode.io/courses/advanced-algorithms/0"
+    ],
+    [
+     "Prefix sums",
+     "https://neetcode.io/courses/advanced-algorithms/4"
+    ],
+    [
+     "Static arrays",
+     "https://neetcode.io/courses/dsa-for-beginners/2"
+    ],
+    [
+     "Dynamic arrays",
+     "https://neetcode.io/courses/dsa-for-beginners/3"
+    ]
+   ],
+   "docs": []
+  },
+  "extra": [
+   {
+    "id": 189,
+    "title": "Rotate Array",
+    "slug": "rotate-array",
+    "difficulty": "M"
+   },
+   {
+    "id": 152,
+    "title": "Maximum Product Subarray",
+    "slug": "maximum-product-subarray",
+    "difficulty": "M"
+   },
+   {
+    "id": 118,
+    "title": "Pascal's Triangle",
+    "slug": "pascals-triangle",
+    "difficulty": "E"
+   }
+  ]
+ },
+ {
+  "day": 2,
+  "topic": "Two Pointers & Sliding Window",
+  "concepts": "Opposite/same-direction pointers; fixed and variable windows; pair/triplet sum",
+  "impl": "list, str; index-based windows",
+  "demo": "Trace window boundaries and pointer invariants",
+  "assign": "Pair sum; 3Sum; container; window sum; longest unique substring",
+  "target": 8,
+  "range": "8–10",
+  "hours": 6,
+  "problems": [
+   {
+    "id": 167,
+    "title": "Two Sum II",
+    "slug": "two-sum-ii-input-array-is-sorted",
+    "difficulty": "M"
+   },
+   {
+    "id": 15,
+    "title": "3Sum",
+    "slug": "3sum",
+    "difficulty": "M"
+   },
+   {
+    "id": 11,
+    "title": "Container With Most Water",
+    "slug": "container-with-most-water",
+    "difficulty": "M"
+   },
+   {
+    "id": 3,
+    "title": "Longest Substring Without Repeating Characters",
+    "slug": "longest-substring-without-repeating-characters",
+    "difficulty": "M"
+   },
+   {
+    "id": 209,
+    "title": "Minimum Size Subarray Sum",
+    "slug": "minimum-size-subarray-sum",
+    "difficulty": "M"
+   }
+  ],
+  "learn": {
+   "lessons": [
+    [
+     "Two pointers",
+     "https://neetcode.io/courses/advanced-algorithms/3"
+    ],
+    [
+     "Sliding window, fixed size",
+     "https://neetcode.io/courses/advanced-algorithms/1"
+    ],
+    [
+     "Sliding window, variable size",
+     "https://neetcode.io/courses/advanced-algorithms/2"
+    ]
+   ],
+   "docs": []
+  },
+  "extra": [
+   {
+    "id": 977,
+    "title": "Squares of a Sorted Array",
+    "slug": "squares-of-a-sorted-array",
+    "difficulty": "E"
+   },
+   {
+    "id": 643,
+    "title": "Maximum Average Subarray I",
+    "slug": "maximum-average-subarray-i",
+    "difficulty": "E"
+   },
+   {
+    "id": 424,
+    "title": "Longest Repeating Character Replacement",
+    "slug": "longest-repeating-character-replacement",
+    "difficulty": "M"
+   }
+  ]
+ },
+ {
+  "day": 3,
+  "topic": "Strings, Hashing & Collections",
+  "concepts": "Frequency maps; sets; anagram grouping; prefix sum with hashing; hash-based optimisation",
+  "impl": "dict, set, Counter, defaultdict; heapq",
+  "demo": "Compare repeated scans with hash lookups",
+  "assign": "Anagram grouping; consecutive sequence; subarray sum; frequent elements",
+  "target": 8,
+  "range": "8–10",
+  "hours": 6,
+  "problems": [
+   {
+    "id": 242,
+    "title": "Valid Anagram",
+    "slug": "valid-anagram",
+    "difficulty": "E"
+   },
+   {
+    "id": 49,
+    "title": "Group Anagrams",
+    "slug": "group-anagrams",
+    "difficulty": "M"
+   },
+   {
+    "id": 128,
+    "title": "Longest Consecutive Sequence",
+    "slug": "longest-consecutive-sequence",
+    "difficulty": "M"
+   },
+   {
+    "id": 560,
+    "title": "Subarray Sum Equals K",
+    "slug": "subarray-sum-equals-k",
+    "difficulty": "M"
+   },
+   {
+    "id": 347,
+    "title": "Top K Frequent Elements",
+    "slug": "top-k-frequent-elements",
+    "difficulty": "M"
+   }
+  ],
+  "learn": {
+   "lessons": [
+    [
+     "Hash usage",
+     "https://neetcode.io/courses/dsa-for-beginners/26"
+    ],
+    [
+     "Hash implementation",
+     "https://neetcode.io/courses/dsa-for-beginners/27"
+    ],
+    [
+     "Prefix sums",
+     "https://neetcode.io/courses/advanced-algorithms/4"
+    ]
+   ],
+   "docs": [
+    [
+     "collections (Counter, defaultdict)",
+     "https://docs.python.org/3/library/collections.html"
+    ],
+    [
+     "heapq",
+     "https://docs.python.org/3/library/heapq.html"
+    ]
+   ]
+  },
+  "extra": [
+   {
+    "id": 205,
+    "title": "Isomorphic Strings",
+    "slug": "isomorphic-strings",
+    "difficulty": "E"
+   },
+   {
+    "id": 290,
+    "title": "Word Pattern",
+    "slug": "word-pattern",
+    "difficulty": "E"
+   },
+   {
+    "id": 438,
+    "title": "Find all Anagrams in a string",
+    "slug": "find-all-anagrams-in-a-string",
+    "difficulty": "M"
+   }
+  ]
+ },
+ {
+  "day": 4,
+  "topic": "Advanced Searching, Sorting & Matrices",
+  "concepts": "Binary search on answer; rotated arrays; merge and quick sort; intervals; matrix traversal",
+  "impl": "sorted(), list.sort(), bisect; nested lists; custom partition",
+  "demo": "Trace search boundaries and partitioning; compare sorting complexity",
+  "assign": "Rotated search; peak; merge intervals; spiral traversal; matrix rotation",
+  "target": 8,
+  "range": "8–10",
+  "hours": 6,
+  "problems": [
+   {
+    "id": 33,
+    "title": "Search in Rotated Sorted Array",
+    "slug": "search-in-rotated-sorted-array",
+    "difficulty": "M"
+   },
+   {
+    "id": 162,
+    "title": "Find Peak Element",
+    "slug": "find-peak-element",
+    "difficulty": "M"
+   },
+   {
+    "id": 56,
+    "title": "Merge Intervals",
+    "slug": "merge-intervals",
+    "difficulty": "M"
+   },
+   {
+    "id": 54,
+    "title": "Spiral Matrix",
+    "slug": "spiral-matrix",
+    "difficulty": "M"
+   },
+   {
+    "id": 48,
+    "title": "Rotate Image",
+    "slug": "rotate-image",
+    "difficulty": "M"
+   }
+  ],
+  "learn": {
+   "lessons": [
+    [
+     "Insertion sort",
+     "https://neetcode.io/courses/dsa-for-beginners/10"
+    ],
+    [
+     "Merge sort",
+     "https://neetcode.io/courses/dsa-for-beginners/11"
+    ],
+    [
+     "Quick sort",
+     "https://neetcode.io/courses/dsa-for-beginners/12"
+    ],
+    [
+     "Search array (binary search)",
+     "https://neetcode.io/courses/dsa-for-beginners/14"
+    ],
+    [
+     "Search range",
+     "https://neetcode.io/courses/dsa-for-beginners/15"
+    ]
+   ],
+   "docs": [
+    [
+     "bisect",
+     "https://docs.python.org/3/library/bisect.html"
+    ]
+   ]
+  },
+  "extra": [
+   {
+    "id": 153,
+    "title": "Find Minimum in Rotated Sorted Array",
+    "slug": "find-minimum-in-rotated-sorted-array",
+    "difficulty": "M"
+   },
+   {
+    "id": 74,
+    "title": "Search a 2D Matrix",
+    "slug": "search-a-2d-matrix",
+    "difficulty": "M"
+   },
+   {
+    "id": 57,
+    "title": "Insert Interval",
+    "slug": "insert-interval",
+    "difficulty": "M"
+   }
+  ]
+ },
+ {
+  "day": 5,
+  "topic": "Linked Lists",
+  "concepts": "Singly/doubly linked lists; insertion/deletion; dummy nodes; reversal; fast/slow pointers",
+  "impl": "Custom ListNode class; None; reference updates",
+  "demo": "Trace node links and edge cases",
+  "assign": "Reverse; middle node; cycle detection; merge sorted lists; intersection",
+  "target": 8,
+  "range": "8–10",
+  "hours": 6,
+  "problems": [
+   {
+    "id": 206,
+    "title": "Reverse Linked List",
+    "slug": "reverse-linked-list",
+    "difficulty": "E"
+   },
+   {
+    "id": 876,
+    "title": "Middle of the Linked List",
+    "slug": "middle-of-the-linked-list",
+    "difficulty": "E"
+   },
+   {
+    "id": 141,
+    "title": "Linked List Cycle",
+    "slug": "linked-list-cycle",
+    "difficulty": "E"
+   },
+   {
+    "id": 21,
+    "title": "Merge Two Sorted Lists",
+    "slug": "merge-two-sorted-lists",
+    "difficulty": "E"
+   },
+   {
+    "id": 160,
+    "title": "Intersection of Two Linked Lists",
+    "slug": "intersection-of-two-linked-lists",
+    "difficulty": "E"
+   }
+  ],
+  "learn": {
+   "lessons": [
+    [
+     "Singly linked lists",
+     "https://neetcode.io/courses/dsa-for-beginners/5"
+    ],
+    [
+     "Doubly linked lists",
+     "https://neetcode.io/courses/dsa-for-beginners/6"
+    ],
+    [
+     "Fast and slow pointers",
+     "https://neetcode.io/courses/advanced-algorithms/5"
+    ]
+   ],
+   "docs": []
+  },
+  "extra": [
+   {
+    "id": 83,
+    "title": "Remove Duplicates from Sorted List",
+    "slug": "remove-duplicates-from-sorted-list",
+    "difficulty": "E"
+   },
+   {
+    "id": 19,
+    "title": "Remove Nth Node From End of List",
+    "slug": "remove-nth-node-from-end-of-list",
+    "difficulty": "M"
+   },
+   {
+    "id": 234,
+    "title": "Palindrome Linked List",
+    "slug": "palindrome-linked-list",
+    "difficulty": "E"
+   }
+  ]
+ },
+ {
+  "day": 6,
+  "topic": "Stacks, Queues & Monotonic Structures",
+  "concepts": "Monotonic stacks and queues; deque; expression evaluation; next greater element",
+  "impl": "list, collections.deque; custom MinStack",
+  "demo": "Trace stack and deque state; compare amortised complexity",
+  "assign": "Valid parentheses; min stack; next greater; daily temperatures; window maximum",
+  "target": 8,
+  "range": "8–10",
+  "hours": 6,
+  "problems": [
+   {
+    "id": 20,
+    "title": "Valid Parentheses",
+    "slug": "valid-parentheses",
+    "difficulty": "E"
+   },
+   {
+    "id": 155,
+    "title": "Min Stack",
+    "slug": "min-stack",
+    "difficulty": "M"
+   },
+   {
+    "id": 496,
+    "title": "Next Greater Element I",
+    "slug": "next-greater-element-i",
+    "difficulty": "E"
+   },
+   {
+    "id": 739,
+    "title": "Daily Temperatures",
+    "slug": "daily-temperatures",
+    "difficulty": "M"
+   },
+   {
+    "id": 239,
+    "title": "Sliding Window Maximum",
+    "slug": "sliding-window-maximum",
+    "difficulty": "H"
+   }
+  ],
+  "learn": {
+   "lessons": [
+    [
+     "Stacks",
+     "https://neetcode.io/courses/dsa-for-beginners/4"
+    ],
+    [
+     "Queues",
+     "https://neetcode.io/courses/dsa-for-beginners/7"
+    ]
+   ],
+   "docs": [
+    [
+     "collections.deque",
+     "https://docs.python.org/3/library/collections.html#collections.deque"
+    ]
+   ]
+  },
+  "extra": [
+   {
+    "id": 150,
+    "title": "Evaluate Reverse Polish Notation",
+    "slug": "evaluate-reverse-polish-notation",
+    "difficulty": "M"
+   },
+   {
+    "id": 735,
+    "title": "Asteroid Collision",
+    "slug": "asteroid-collision",
+    "difficulty": "M"
+   },
+   {
+    "id": 853,
+    "title": "Car Fleet",
+    "slug": "car-fleet",
+    "difficulty": "M"
+   }
+  ]
+ },
+ {
+  "day": 7,
+  "topic": "Recursion & Backtracking",
+  "concepts": "Recursion trees; decision trees; subsets; permutations; combinations; pruning",
+  "impl": "Recursive functions; list.copy(); sets; visited matrix",
+  "demo": "Trace choose/explore/undo and base cases",
+  "assign": "Subsets; permutations; combination sum; word search; N-Queens (stretch)",
+  "target": 6,
+  "range": "6–8",
+  "hours": 6,
+  "problems": [
+   {
+    "id": 78,
+    "title": "Subsets",
+    "slug": "subsets",
+    "difficulty": "M"
+   },
+   {
+    "id": 46,
+    "title": "Permutations",
+    "slug": "permutations",
+    "difficulty": "M"
+   },
+   {
+    "id": 39,
+    "title": "Combination Sum",
+    "slug": "combination-sum",
+    "difficulty": "M"
+   },
+   {
+    "id": 79,
+    "title": "Word Search",
+    "slug": "word-search",
+    "difficulty": "M"
+   },
+   {
+    "id": 51,
+    "title": "N-Queens",
+    "slug": "n-queens",
+    "difficulty": "H"
+   }
+  ],
+  "learn": {
+   "lessons": [
+    [
+     "Factorial (recursion)",
+     "https://neetcode.io/courses/dsa-for-beginners/8"
+    ],
+    [
+     "Fibonacci (recursion)",
+     "https://neetcode.io/courses/dsa-for-beginners/9"
+    ],
+    [
+     "Subsets",
+     "https://neetcode.io/courses/advanced-algorithms/11"
+    ],
+    [
+     "Combinations",
+     "https://neetcode.io/courses/advanced-algorithms/12"
+    ],
+    [
+     "Permutations",
+     "https://neetcode.io/courses/advanced-algorithms/13"
+    ]
+   ],
+   "docs": []
+  },
+  "extra": [
+   {
+    "id": 17,
+    "title": "Letter Combinations of a Phone Number",
+    "slug": "letter-combinations-of-a-phone-number",
+    "difficulty": "M"
+   }
+  ]
+ },
+ {
+  "day": 8,
+  "topic": "Trees, BST & Heaps",
+  "concepts": "Binary tree traversals; height; diameter; BST validation; heaps; priority queues",
+  "impl": "TreeNode class; deque; heapq",
+  "demo": "Implement DFS/BFS and heap operations",
+  "assign": "Tree depth; level order; validate BST; LCA; Kth largest",
+  "target": 8,
+  "range": "8–10",
+  "hours": 6,
+  "problems": [
+   {
+    "id": 104,
+    "title": "Maximum Depth of Binary Tree",
+    "slug": "maximum-depth-of-binary-tree",
+    "difficulty": "E"
+   },
+   {
+    "id": 102,
+    "title": "Binary Tree Level Order Traversal",
+    "slug": "binary-tree-level-order-traversal",
+    "difficulty": "M"
+   },
+   {
+    "id": 98,
+    "title": "Validate Binary Search Tree",
+    "slug": "validate-binary-search-tree",
+    "difficulty": "M"
+   },
+   {
+    "id": 236,
+    "title": "Lowest Common Ancestor of a Binary Tree",
+    "slug": "lowest-common-ancestor-of-a-binary-tree",
+    "difficulty": "M"
+   },
+   {
+    "id": 215,
+    "title": "Kth Largest Element in an Array",
+    "slug": "kth-largest-element-in-an-array",
+    "difficulty": "M"
+   }
+  ],
+  "learn": {
+   "lessons": [
+    [
+     "Binary tree",
+     "https://neetcode.io/courses/dsa-for-beginners/16"
+    ],
+    [
+     "Binary search tree",
+     "https://neetcode.io/courses/dsa-for-beginners/17"
+    ],
+    [
+     "Depth-first search",
+     "https://neetcode.io/courses/dsa-for-beginners/19"
+    ],
+    [
+     "Breadth-first search",
+     "https://neetcode.io/courses/dsa-for-beginners/20"
+    ],
+    [
+     "Heap properties",
+     "https://neetcode.io/courses/dsa-for-beginners/23"
+    ],
+    [
+     "Push and pop",
+     "https://neetcode.io/courses/dsa-for-beginners/24"
+    ],
+    [
+     "Heapify",
+     "https://neetcode.io/courses/dsa-for-beginners/25"
+    ]
+   ],
+   "docs": [
+    [
+     "heapq",
+     "https://docs.python.org/3/library/heapq.html"
+    ]
+   ]
+  },
+  "extra": [
+   {
+    "id": 226,
+    "title": "Invert Binary Tree",
+    "slug": "invert-binary-tree",
+    "difficulty": "E"
+   },
+   {
+    "id": 100,
+    "title": "Same Tree",
+    "slug": "same-tree",
+    "difficulty": "E"
+   },
+   {
+    "id": 543,
+    "title": "Diameter of Binary Tree",
+    "slug": "diameter-of-binary-tree",
+    "difficulty": "E"
+   }
+  ]
+ },
+ {
+  "day": 9,
+  "topic": "Graphs & Greedy Algorithms",
+  "concepts": "Adjacency lists; BFS/DFS; connected components; cycle detection; interval scheduling; greedy choices",
+  "impl": "Adjacency lists, defaultdict, set, deque; sorted intervals",
+  "demo": "Trace visited states and justify greedy decisions",
+  "assign": "Islands; flood fill; path existence; jump game; intervals",
+  "target": 6,
+  "range": "6–8",
+  "hours": 6,
+  "problems": [
+   {
+    "id": 200,
+    "title": "Number of Islands",
+    "slug": "number-of-islands",
+    "difficulty": "M"
+   },
+   {
+    "id": 733,
+    "title": "Flood Fill",
+    "slug": "flood-fill",
+    "difficulty": "E"
+   },
+   {
+    "id": 1971,
+    "title": "Find if Path Exists in Graph",
+    "slug": "find-if-path-exists-in-graph",
+    "difficulty": "E"
+   },
+   {
+    "id": 55,
+    "title": "Jump Game",
+    "slug": "jump-game",
+    "difficulty": "M"
+   },
+   {
+    "id": 435,
+    "title": "Non-overlapping Intervals",
+    "slug": "non-overlapping-intervals",
+    "difficulty": "M"
+   }
+  ],
+  "learn": {
+   "lessons": [
+    [
+     "Intro to graphs",
+     "https://neetcode.io/courses/dsa-for-beginners/28"
+    ],
+    [
+     "Adjacency list",
+     "https://neetcode.io/courses/dsa-for-beginners/31"
+    ],
+    [
+     "Matrix DFS",
+     "https://neetcode.io/courses/dsa-for-beginners/29"
+    ],
+    [
+     "Matrix BFS",
+     "https://neetcode.io/courses/dsa-for-beginners/30"
+    ]
+   ],
+   "docs": []
+  },
+  "extra": [
+   {
+    "id": 207,
+    "title": "Course Schedule",
+    "slug": "course-schedule",
+    "difficulty": "M"
+   }
+  ]
+ },
+ {
+  "day": 10,
+  "topic": "Dynamic Programming & Problem-Solving",
+  "concepts": "Optimal substructure; overlapping subproblems; memoisation; tabulation; space optimisation; 1D/2D DP",
+  "impl": "Lists, nested lists, functools.cache; rolling state",
+  "demo": "Derive state, transition, base case and evaluation order",
+  "assign": "Climbing stairs; house robber; coin change; unique paths; LCS",
+  "target": 6,
+  "range": "6–8",
+  "hours": 6,
+  "problems": [
+   {
+    "id": 70,
+    "title": "Climbing Stairs",
+    "slug": "climbing-stairs",
+    "difficulty": "E"
+   },
+   {
+    "id": 198,
+    "title": "House Robber",
+    "slug": "house-robber",
+    "difficulty": "M"
+   },
+   {
+    "id": 322,
+    "title": "Coin Change",
+    "slug": "coin-change",
+    "difficulty": "M"
+   },
+   {
+    "id": 62,
+    "title": "Unique Paths",
+    "slug": "unique-paths",
+    "difficulty": "M"
+   },
+   {
+    "id": 1143,
+    "title": "Longest Common Subsequence",
+    "slug": "longest-common-subsequence",
+    "difficulty": "M"
+   }
+  ],
+  "learn": {
+   "lessons": [
+    [
+     "1-dimension DP",
+     "https://neetcode.io/courses/dsa-for-beginners/32"
+    ],
+    [
+     "2-dimension DP",
+     "https://neetcode.io/courses/dsa-for-beginners/33"
+    ],
+    [
+     "Longest common subsequence",
+     "https://neetcode.io/courses/advanced-algorithms/20"
+    ]
+   ],
+   "docs": [
+    [
+     "functools.cache",
+     "https://docs.python.org/3/library/functools.html#functools.cache"
+    ]
+   ]
+  },
+  "extra": [
+   {
+    "id": 300,
+    "title": "Longest Increasing Subsequence",
+    "slug": "longest-increasing-subsequence",
+    "difficulty": "M"
+   }
+  ]
+ }
+]

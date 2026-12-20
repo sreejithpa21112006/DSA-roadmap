@@ -1,0 +1,539 @@
+[
+ {
+  "n": 1,
+  "topic": "Python Fundamentals & Coding Setup",
+  "concepts": "Python execution; indentation; variables; numeric and string data types; type conversion; operators; input/output; formatted strings",
+  "demo": "Create and run Python programs; identify indentation, syntax and type errors",
+  "practice": [
+   "Calculator",
+   "Swap values",
+   "Area/perimeter",
+   "Temperature conversion",
+   "Simple interest",
+   "Even/odd",
+   "Largest of two",
+   "Digit extraction"
+  ],
+  "platform": "8–10 beginner problems",
+  "platformTarget": 8,
+  "checks": [
+   "10-question syntax quiz",
+   "2 coding tasks"
+  ],
+  "outcome": "Students can independently write, execute and debug basic Python programs.",
+  "hours": 6,
+  "learn": {
+   "lessons": [],
+   "docs": [
+    [
+     "Python tutorial: an informal introduction",
+     "https://docs.python.org/3/tutorial/introduction.html"
+    ],
+    [
+     "Python tutorial: input and output",
+     "https://docs.python.org/3/tutorial/inputoutput.html"
+    ]
+   ]
+  },
+  "problems": [
+   {
+    "id": 2235,
+    "title": "Add Two Integers",
+    "slug": "add-two-integers",
+    "difficulty": "E"
+   },
+   {
+    "id": 2469,
+    "title": "Convert the Temperature",
+    "slug": "convert-the-temperature",
+    "difficulty": "E"
+   },
+   {
+    "id": 1281,
+    "title": "Subtract the Product and Sum of Digits of an Integer",
+    "slug": "subtract-the-product-and-sum-of-digits-of-an-integer",
+    "difficulty": "E"
+   },
+   {
+    "id": 2413,
+    "title": "Smallest Even Multiple",
+    "slug": "smallest-even-multiple",
+    "difficulty": "E"
+   },
+   {
+    "id": 1523,
+    "title": "Count Odd Numbers in an Interval Range",
+    "slug": "count-odd-numbers-in-an-interval-range",
+    "difficulty": "E"
+   },
+   {
+    "id": 2894,
+    "title": "Divisible and Non-divisible Sums Difference",
+    "slug": "divisible-and-non-divisible-sums-difference",
+    "difficulty": "E"
+   },
+   {
+    "id": 2544,
+    "title": "Alternating Digit Sum",
+    "slug": "alternating-digit-sum",
+    "difficulty": "E"
+   },
+   {
+    "id": 1979,
+    "title": "Find Greatest Common Divisor of Array",
+    "slug": "find-greatest-common-divisor-of-array",
+    "difficulty": "E"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "topic": "Decision Making, Loops & Logical Thinking",
+  "concepts": "if, elif, else; nested conditions; for and while loops; range; break, continue and pass; counters and accumulators",
+  "demo": "Dry-run loops and conditions; use range effectively; translate logic into code",
+  "practice": [
+   "Largest of three",
+   "Leap year",
+   "Grade calculator",
+   "Multiplication table",
+   "Sum of digits",
+   "Reverse number",
+   "Palindrome",
+   "Armstrong number",
+   "Prime check",
+   "Factorial",
+   "Fibonacci",
+   "Patterns"
+  ],
+  "platform": "10–12 logic problems",
+  "platformTarget": 10,
+  "checks": [
+   "3 timed coding problems"
+  ],
+  "outcome": "Students can solve condition- and loop-based logical problems.",
+  "hours": 6,
+  "learn": {
+   "lessons": [],
+   "docs": [
+    [
+     "Python tutorial: control flow (if, for, range, break, continue)",
+     "https://docs.python.org/3/tutorial/controlflow.html"
+    ]
+   ]
+  },
+  "problems": [
+   {
+    "id": 412,
+    "title": "Fizz Buzz",
+    "slug": "fizz-buzz",
+    "difficulty": "E"
+   },
+   {
+    "id": 1342,
+    "title": "Number of Steps to Reduce a Number to Zero",
+    "slug": "number-of-steps-to-reduce-a-number-to-zero",
+    "difficulty": "E"
+   },
+   {
+    "id": 9,
+    "title": "Palindrome Number",
+    "slug": "palindrome-number",
+    "difficulty": "E"
+   },
+   {
+    "id": 202,
+    "title": "Happy Number",
+    "slug": "happy-number",
+    "difficulty": "E"
+   },
+   {
+    "id": 263,
+    "title": "Ugly Number",
+    "slug": "ugly-number",
+    "difficulty": "E"
+   },
+   {
+    "id": 1822,
+    "title": "Sign of the Product of an Array",
+    "slug": "sign-of-the-product-of-an-array",
+    "difficulty": "E"
+   },
+   {
+    "id": 1672,
+    "title": "Richest Customer Wealth",
+    "slug": "richest-customer-wealth",
+    "difficulty": "E"
+   },
+   {
+    "id": 1491,
+    "title": "Average Salary Excluding the Minimum and Maximum Salary",
+    "slug": "average-salary-excluding-the-minimum-and-maximum-salary",
+    "difficulty": "E"
+   },
+   {
+    "id": 2011,
+    "title": "Final Value of Variable After Performing Operations",
+    "slug": "final-value-of-variable-after-performing-operations",
+    "difficulty": "E"
+   },
+   {
+    "id": 1374,
+    "title": "Generate a String With Characters That Have Odd Counts",
+    "slug": "generate-a-string-with-characters-that-have-odd-counts",
+    "difficulty": "E"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "topic": "Functions, Strings & Core Collections",
+  "concepts": "Functions; parameters; return values; scope; strings; lists; tuples; sets; dictionaries; indexing, slicing and common operations",
+  "demo": "Choose the correct collection; trace list/string operations; build reusable functions",
+  "practice": [
+   "Max/min in list",
+   "Sum/average",
+   "Reverse list/string",
+   "Second largest",
+   "Frequency dictionary",
+   "Remove duplicates",
+   "Word count",
+   "Palindrome",
+   "Anagram basics",
+   "Set operations"
+  ],
+  "platform": "8–10 collection problems",
+  "platformTarget": 8,
+  "checks": [
+   "1 debugging task",
+   "3 coding tasks"
+  ],
+  "outcome": "Students can use functions and Python collections for problem solving.",
+  "hours": 6,
+  "learn": {
+   "lessons": [],
+   "docs": [
+    [
+     "Python tutorial: defining functions",
+     "https://docs.python.org/3/tutorial/controlflow.html#defining-functions"
+    ],
+    [
+     "Python tutorial: lists, tuples, sets, dictionaries",
+     "https://docs.python.org/3/tutorial/datastructures.html"
+    ]
+   ]
+  },
+  "problems": [
+   {
+    "id": 344,
+    "title": "Reverse String",
+    "slug": "reverse-string",
+    "difficulty": "E"
+   },
+   {
+    "id": 125,
+    "title": "Valid Palindrome",
+    "slug": "valid-palindrome",
+    "difficulty": "E"
+   },
+   {
+    "id": 217,
+    "title": "Contains Duplicate",
+    "slug": "contains-duplicate",
+    "difficulty": "E"
+   },
+   {
+    "id": 1,
+    "title": "Two Sum",
+    "slug": "two-sum",
+    "difficulty": "E"
+   },
+   {
+    "id": 387,
+    "title": "First Unique Character in a String",
+    "slug": "first-unique-character-in-a-string",
+    "difficulty": "E"
+   },
+   {
+    "id": 383,
+    "title": "Ransom Note",
+    "slug": "ransom-note",
+    "difficulty": "E"
+   },
+   {
+    "id": 1480,
+    "title": "Running Sum of 1d Array",
+    "slug": "running-sum-of-1d-array",
+    "difficulty": "E"
+   },
+   {
+    "id": 349,
+    "title": "Intersection of Two Arrays",
+    "slug": "intersection-of-two-arrays",
+    "difficulty": "E"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "topic": "Problem-Solving Foundations for DSA",
+  "concepts": "Problem understanding; constraints; pseudocode; dry run; test cases; exceptions; nested lists/dictionaries; Big-O intuition; list traversal, insertion, deletion and search",
+  "demo": "Convert problems into steps; compare alternative solutions; handle invalid inputs",
+  "practice": [
+   "Matrix traversal",
+   "List rotation",
+   "Move zeros",
+   "Missing number",
+   "Pair sum",
+   "Merge lists",
+   "Remove duplicates from sorted list",
+   "Dictionary-based counting",
+   "Prefix-sum introduction"
+  ],
+  "platform": "8 DSA foundation problems",
+  "platformTarget": 8,
+  "checks": [
+   "Complexity worksheet",
+   "2 coding tasks"
+  ],
+  "outcome": "Students can approach list/string problems systematically and estimate basic complexity.",
+  "hours": 6,
+  "learn": {
+   "lessons": [
+    [
+     "Static arrays",
+     "https://neetcode.io/courses/dsa-for-beginners/2"
+    ],
+    [
+     "Dynamic arrays",
+     "https://neetcode.io/courses/dsa-for-beginners/3"
+    ],
+    [
+     "Prefix sums",
+     "https://neetcode.io/courses/advanced-algorithms/4"
+    ]
+   ],
+   "docs": [
+    [
+     "Python tutorial: errors and exceptions",
+     "https://docs.python.org/3/tutorial/errors.html"
+    ],
+    [
+     "Time complexity of Python operations",
+     "https://wiki.python.org/moin/TimeComplexity"
+    ]
+   ]
+  },
+  "problems": [
+   {
+    "id": 26,
+    "title": "Remove Duplicates from Sorted Array",
+    "slug": "remove-duplicates-from-sorted-array",
+    "difficulty": "E"
+   },
+   {
+    "id": 27,
+    "title": "Remove Element",
+    "slug": "remove-element",
+    "difficulty": "E"
+   },
+   {
+    "id": 283,
+    "title": "Move Zeroes",
+    "slug": "move-zeroes",
+    "difficulty": "E"
+   },
+   {
+    "id": 136,
+    "title": "Single Number",
+    "slug": "single-number",
+    "difficulty": "E"
+   },
+   {
+    "id": 66,
+    "title": "Plus One",
+    "slug": "plus-one",
+    "difficulty": "E"
+   },
+   {
+    "id": 88,
+    "title": "Merge Sorted Array",
+    "slug": "merge-sorted-array",
+    "difficulty": "E"
+   },
+   {
+    "id": 268,
+    "title": "Missing Number",
+    "slug": "missing-number",
+    "difficulty": "E"
+   },
+   {
+    "id": 485,
+    "title": "Max Consecutive Ones",
+    "slug": "max-consecutive-ones",
+    "difficulty": "E"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "topic": "Searching, Sorting & Recursion Basics",
+  "concepts": "Linear search; binary search prerequisites; Bubble, Selection and Insertion Sort; recursion; base case; call stack; slicing versus in-place operations",
+  "demo": "Compare searches; visualize sort passes; trace recursive function calls",
+  "practice": [
+   "Linear/binary search",
+   "First/last occurrence",
+   "Bubble/selection/insertion sort",
+   "Recursive factorial",
+   "Fibonacci",
+   "Sum of n numbers",
+   "Power",
+   "Reverse string recursively"
+  ],
+  "platform": "8 algorithm problems",
+  "platformTarget": 8,
+  "checks": [
+   "Timed search/sort challenge",
+   "Recursion trace"
+  ],
+  "outcome": "Students understand elementary algorithms and can trace recursive solutions.",
+  "hours": 6,
+  "learn": {
+   "lessons": [
+    [
+     "Search array (binary search)",
+     "https://neetcode.io/courses/dsa-for-beginners/14"
+    ],
+    [
+     "Insertion sort",
+     "https://neetcode.io/courses/dsa-for-beginners/10"
+    ],
+    [
+     "Factorial (recursion)",
+     "https://neetcode.io/courses/dsa-for-beginners/8"
+    ],
+    [
+     "Fibonacci (recursion)",
+     "https://neetcode.io/courses/dsa-for-beginners/9"
+    ]
+   ],
+   "docs": []
+  },
+  "problems": [
+   {
+    "id": 704,
+    "title": "Binary Search",
+    "slug": "binary-search",
+    "difficulty": "E"
+   },
+   {
+    "id": 35,
+    "title": "Search Insert Position",
+    "slug": "search-insert-position",
+    "difficulty": "E"
+   },
+   {
+    "id": 69,
+    "title": "Sqrt(x)",
+    "slug": "sqrtx",
+    "difficulty": "E"
+   },
+   {
+    "id": 367,
+    "title": "Valid Perfect Square",
+    "slug": "valid-perfect-square",
+    "difficulty": "E"
+   },
+   {
+    "id": 509,
+    "title": "Fibonacci Number",
+    "slug": "fibonacci-number",
+    "difficulty": "E"
+   },
+   {
+    "id": 231,
+    "title": "Power of Two",
+    "slug": "power-of-two",
+    "difficulty": "E"
+   },
+   {
+    "id": 326,
+    "title": "Power of Three",
+    "slug": "power-of-three",
+    "difficulty": "E"
+   },
+   {
+    "id": 912,
+    "title": "Sort an Array",
+    "slug": "sort-an-array",
+    "difficulty": "M"
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "topic": "Stack, Queue & DSA Readiness",
+  "concepts": "Stack using list; queue using collections.deque; LIFO/FIFO; operations and applications; linked-list idea; revision of complexity and coding discipline",
+  "demo": "Implement stack and queue; demonstrate push/pop/peek and enqueue/dequeue",
+  "practice": [
+   "Balanced-parentheses introduction",
+   "Reverse using stack",
+   "Queue simulation",
+   "Mixed list/string/dictionary revision problems"
+  ],
+  "platform": "4 mixed platform problems",
+  "platformTarget": 4,
+  "checks": [
+   "60-minute readiness assessment (10 MCQs + 3 coding problems + review)"
+  ],
+  "outcome": "Students are ready to begin core DSA with Python.",
+  "hours": 6,
+  "learn": {
+   "lessons": [
+    [
+     "Stacks",
+     "https://neetcode.io/courses/dsa-for-beginners/4"
+    ],
+    [
+     "Queues",
+     "https://neetcode.io/courses/dsa-for-beginners/7"
+    ]
+   ],
+   "docs": [
+    [
+     "Lists as stacks",
+     "https://docs.python.org/3/tutorial/datastructures.html#using-lists-as-stacks"
+    ],
+    [
+     "Lists as queues (deque)",
+     "https://docs.python.org/3/tutorial/datastructures.html#using-lists-as-queues"
+    ]
+   ]
+  },
+  "problems": [
+   {
+    "id": 232,
+    "title": "Implement Queue using Stacks",
+    "slug": "implement-queue-using-stacks",
+    "difficulty": "E"
+   },
+   {
+    "id": 225,
+    "title": "Implement Stack using Queues",
+    "slug": "implement-stack-using-queues",
+    "difficulty": "E"
+   },
+   {
+    "id": 844,
+    "title": "Backspace String Compare",
+    "slug": "backspace-string-compare",
+    "difficulty": "E"
+   },
+   {
+    "id": 1047,
+    "title": "Remove All Adjacent Duplicates In String",
+    "slug": "remove-all-adjacent-duplicates-in-string",
+    "difficulty": "E"
+   }
+  ]
+ }
+]

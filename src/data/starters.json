@@ -1,0 +1,202 @@
+{
+ "53": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def maxSubArray(self, nums: List[int]) -> int:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().maxSubArray([-2, 1, -3, 4, -1, 2, 1, -5, 4]))   # expected: 6\n",
+  "exp": "6"
+ },
+ "238": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def productExceptSelf(self, nums: List[int]) -> List[int]:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().productExceptSelf([1, 2, 3, 4]))   # expected: [24, 12, 8, 6]\n",
+  "exp": "[24, 12, 8, 6]"
+ },
+ "169": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def majorityElement(self, nums: List[int]) -> int:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().majorityElement([2, 2, 1, 1, 1, 2, 2]))   # expected: 2\n",
+  "exp": "2"
+ },
+ "724": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def pivotIndex(self, nums: List[int]) -> int:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().pivotIndex([1, 7, 3, 6, 5, 6]))   # expected: 3\n",
+  "exp": "3"
+ },
+ "121": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def maxProfit(self, prices: List[int]) -> int:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().maxProfit([7, 1, 5, 3, 6, 4]))   # expected: 5\n",
+  "exp": "5"
+ },
+ "167": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def twoSum(self, numbers: List[int], target: int) -> List[int]:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().twoSum([2, 7, 11, 15], 9))   # expected: [1, 2]\n",
+  "exp": "[1, 2]"
+ },
+ "15": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def threeSum(self, nums: List[int]) -> List[List[int]]:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\n# sorted so the order of your answer does not matter\nprint(sorted(sorted(t) for t in Solution().threeSum([-1, 0, 1, 2, -1, -4])))   # expected: [[-1, -1, 2], [-1, 0, 1]]\n",
+  "exp": "[[-1, -1, 2], [-1, 0, 1]]"
+ },
+ "11": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def maxArea(self, height: List[int]) -> int:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().maxArea([1, 8, 6, 2, 5, 4, 8, 3, 7]))   # expected: 49\n",
+  "exp": "49"
+ },
+ "3": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def lengthOfLongestSubstring(self, s: str) -> int:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().lengthOfLongestSubstring(\"abcabcbb\"))   # expected: 3\n",
+  "exp": "3"
+ },
+ "209": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def minSubArrayLen(self, target: int, nums: List[int]) -> int:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().minSubArrayLen(7, [2, 3, 1, 2, 4, 3]))   # expected: 2\n",
+  "exp": "2"
+ },
+ "242": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def isAnagram(self, s: str, t: str) -> bool:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().isAnagram(\"anagram\", \"nagaram\"))   # expected: True\n",
+  "exp": "True"
+ },
+ "49": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def groupAnagrams(self, strs: List[str]) -> List[List[str]]:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\n# sorted so the order of your answer does not matter\nprint(sorted(sorted(g) for g in Solution().groupAnagrams([\"eat\", \"tea\", \"tan\", \"ate\", \"nat\", \"bat\"])))   # expected: [['ate', 'eat', 'tea'], ['bat'], ['nat', 'tan']]\n",
+  "exp": "[['ate', 'eat', 'tea'], ['bat'], ['nat', 'tan']]"
+ },
+ "128": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def longestConsecutive(self, nums: List[int]) -> int:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().longestConsecutive([100, 4, 200, 1, 3, 2]))   # expected: 4\n",
+  "exp": "4"
+ },
+ "560": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def subarraySum(self, nums: List[int], k: int) -> int:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().subarraySum([1, 1, 1], 2))   # expected: 2\n",
+  "exp": "2"
+ },
+ "347": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def topKFrequent(self, nums: List[int], k: int) -> List[int]:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\n# sorted so the order of your answer does not matter\nprint(sorted(Solution().topKFrequent([1, 1, 1, 2, 2, 3], 2)))   # expected: [1, 2]\n",
+  "exp": "[1, 2]"
+ },
+ "33": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def search(self, nums: List[int], target: int) -> int:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().search([4, 5, 6, 7, 0, 1, 2], 0))   # expected: 4\n",
+  "exp": "4"
+ },
+ "162": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def findPeakElement(self, nums: List[int]) -> int:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().findPeakElement([1, 2, 3, 1]))   # expected: 2\n",
+  "exp": "2"
+ },
+ "56": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def merge(self, intervals: List[List[int]]) -> List[List[int]]:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().merge([[1, 3], [2, 6], [8, 10], [15, 18]]))   # expected: [[1, 6], [8, 10], [15, 18]]\n",
+  "exp": "[[1, 6], [8, 10], [15, 18]]"
+ },
+ "54": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def spiralOrder(self, matrix: List[List[int]]) -> List[int]:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().spiralOrder([[1, 2, 3], [4, 5, 6], [7, 8, 9]]))   # expected: [1, 2, 3, 6, 9, 8, 7, 4, 5]\n",
+  "exp": "[1, 2, 3, 6, 9, 8, 7, 4, 5]"
+ },
+ "48": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def rotate(self, matrix: List[List[int]]) -> None:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nm = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]\nSolution().rotate(m)   # in place, returns nothing\nprint(m)   # expected: [[7, 4, 1], [8, 5, 2], [9, 6, 3]]\n",
+  "exp": "[[7, 4, 1], [8, 5, 2], [9, 6, 3]]"
+ },
+ "206": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\n# ListNode, make_list([..]) and to_list(node) are already available for testing.\n# class ListNode:  val, next\n\nclass Solution:\n    def reverseList(self, head: Optional[ListNode]) -> Optional[ListNode]:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(to_list(Solution().reverseList(make_list([1, 2, 3, 4, 5]))))   # expected: [5, 4, 3, 2, 1]\n",
+  "exp": "[5, 4, 3, 2, 1]"
+ },
+ "876": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\n# ListNode, make_list([..]) and to_list(node) are already available for testing.\n# class ListNode:  val, next\n\nclass Solution:\n    def middleNode(self, head: Optional[ListNode]) -> Optional[ListNode]:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(to_list(Solution().middleNode(make_list([1, 2, 3, 4, 5]))))   # expected: [3, 4, 5]\n",
+  "exp": "[3, 4, 5]"
+ },
+ "141": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\n# ListNode, make_list([..]) and to_list(node) are already available for testing.\n# class ListNode:  val, next\n\nclass Solution:\n    def hasCycle(self, head: Optional[ListNode]) -> bool:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nhead = make_list([3, 2, 0, -4])\nhead.next.next.next.next = head.next   # the tail points back to the 2nd node\nprint(Solution().hasCycle(head))   # expected: True\n",
+  "exp": "True"
+ },
+ "21": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\n# ListNode, make_list([..]) and to_list(node) are already available for testing.\n# class ListNode:  val, next\n\nclass Solution:\n    def mergeTwoLists(self, list1: Optional[ListNode], list2: Optional[ListNode]) -> Optional[ListNode]:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(to_list(Solution().mergeTwoLists(make_list([1, 2, 4]), make_list([1, 3, 4]))))   # expected: [1, 1, 2, 3, 4, 4]\n",
+  "exp": "[1, 1, 2, 3, 4, 4]"
+ },
+ "160": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\n# ListNode, make_list([..]) and to_list(node) are already available for testing.\n# class ListNode:  val, next\n\nclass Solution:\n    def getIntersectionNode(self, headA: ListNode, headB: ListNode) -> Optional[ListNode]:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\ncommon = make_list([8, 4, 5])\na = ListNode(4, ListNode(1, common))\nb = ListNode(5, ListNode(6, ListNode(1, common)))\nprint(Solution().getIntersectionNode(a, b).val)   # expected: 8\n",
+  "exp": "8"
+ },
+ "20": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def isValid(self, s: str) -> bool:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().isValid(\"()[]{}\"))   # expected: True\n",
+  "exp": "True"
+ },
+ "155": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass MinStack:\n\n    def __init__(self):\n        pass\n\n    def push(self, val: int) -> None:\n        pass\n\n    def pop(self) -> None:\n        pass\n\n    def top(self) -> int:\n        pass\n\n    def getMin(self) -> int:\n        pass\n\n\ns = MinStack()\ns.push(-2)\ns.push(0)\ns.push(-3)\nprint(s.getMin())   # expected: -3\ns.pop()\nprint(s.top())      # expected: 0\nprint(s.getMin())   # expected: -2\n",
+  "exp": "-3\n0\n-2"
+ },
+ "496": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def nextGreaterElement(self, nums1: List[int], nums2: List[int]) -> List[int]:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().nextGreaterElement([4, 1, 2], [1, 3, 4, 2]))   # expected: [-1, 3, -1]\n",
+  "exp": "[-1, 3, -1]"
+ },
+ "739": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def dailyTemperatures(self, temperatures: List[int]) -> List[int]:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().dailyTemperatures([73, 74, 75, 71, 69, 72, 76, 73]))   # expected: [1, 1, 4, 2, 1, 1, 0, 0]\n",
+  "exp": "[1, 1, 4, 2, 1, 1, 0, 0]"
+ },
+ "239": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def maxSlidingWindow(self, nums: List[int], k: int) -> List[int]:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().maxSlidingWindow([1, 3, -1, -3, 5, 3, 6, 7], 3))   # expected: [3, 3, 5, 5, 6, 7]\n",
+  "exp": "[3, 3, 5, 5, 6, 7]"
+ },
+ "78": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def subsets(self, nums: List[int]) -> List[List[int]]:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\n# sorted so the order of your answer does not matter\nprint(sorted(sorted(s) for s in Solution().subsets([1, 2, 3])))   # expected: [[], [1], [1, 2], [1, 2, 3], [1, 3], [2], [2, 3], [3]]\n",
+  "exp": "[[], [1], [1, 2], [1, 2, 3], [1, 3], [2], [2, 3], [3]]"
+ },
+ "46": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def permute(self, nums: List[int]) -> List[List[int]]:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\n# sorted so the order of your answer does not matter\nprint(sorted(Solution().permute([1, 2, 3])))   # expected: [[1, 2, 3], [1, 3, 2], [2, 1, 3], [2, 3, 1], [3, 1, 2], [3, 2, 1]]\n",
+  "exp": "[[1, 2, 3], [1, 3, 2], [2, 1, 3], [2, 3, 1], [3, 1, 2], [3, 2, 1]]"
+ },
+ "39": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def combinationSum(self, candidates: List[int], target: int) -> List[List[int]]:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\n# sorted so the order of your answer does not matter\nprint(sorted(sorted(c) for c in Solution().combinationSum([2, 3, 6, 7], 7)))   # expected: [[2, 2, 3], [7]]\n",
+  "exp": "[[2, 2, 3], [7]]"
+ },
+ "79": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def exist(self, board: List[List[str]], word: str) -> bool:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nboard = [[\"A\", \"B\", \"C\", \"E\"], [\"S\", \"F\", \"C\", \"S\"], [\"A\", \"D\", \"E\", \"E\"]]\nprint(Solution().exist(board, \"ABCCED\"))   # expected: True\n",
+  "exp": "True"
+ },
+ "51": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def solveNQueens(self, n: int) -> List[List[str]]:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\n# sorted so the order of your answer does not matter\nprint(sorted(Solution().solveNQueens(4)))   # expected: [['..Q.', 'Q...', '...Q', '.Q..'], ['.Q..', '...Q', 'Q...', '..Q.']]\n",
+  "exp": "[['..Q.', 'Q...', '...Q', '.Q..'], ['.Q..', '...Q', 'Q...', '..Q.']]"
+ },
+ "104": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\n# TreeNode, make_tree([..]) (level order, None = empty) and find_node(root, val) are already available.\n# class TreeNode:  val, left, right\n\nclass Solution:\n    def maxDepth(self, root: Optional[TreeNode]) -> int:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().maxDepth(make_tree([3, 9, 20, None, None, 15, 7])))   # expected: 3\n",
+  "exp": "3"
+ },
+ "102": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\n# TreeNode, make_tree([..]) (level order, None = empty) and find_node(root, val) are already available.\n# class TreeNode:  val, left, right\n\nclass Solution:\n    def levelOrder(self, root: Optional[TreeNode]) -> List[List[int]]:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().levelOrder(make_tree([3, 9, 20, None, None, 15, 7])))   # expected: [[3], [9, 20], [15, 7]]\n",
+  "exp": "[[3], [9, 20], [15, 7]]"
+ },
+ "98": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\n# TreeNode, make_tree([..]) (level order, None = empty) and find_node(root, val) are already available.\n# class TreeNode:  val, left, right\n\nclass Solution:\n    def isValidBST(self, root: Optional[TreeNode]) -> bool:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().isValidBST(make_tree([2, 1, 3])))   # expected: True\n",
+  "exp": "True"
+ },
+ "236": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\n# TreeNode, make_tree([..]) (level order, None = empty) and find_node(root, val) are already available.\n# class TreeNode:  val, left, right\n\nclass Solution:\n    def lowestCommonAncestor(self, root: 'TreeNode', p: 'TreeNode', q: 'TreeNode') -> 'TreeNode':\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nroot = make_tree([3, 5, 1, 6, 2, 0, 8, None, None, 7, 4])\nprint(Solution().lowestCommonAncestor(root, find_node(root, 5), find_node(root, 1)).val)   # expected: 3\n",
+  "exp": "3"
+ },
+ "215": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def findKthLargest(self, nums: List[int], k: int) -> int:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().findKthLargest([3, 2, 1, 5, 6, 4], 2))   # expected: 5\n",
+  "exp": "5"
+ },
+ "200": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def numIslands(self, grid: List[List[str]]) -> int:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\ngrid = [[\"1\", \"1\", \"1\", \"1\", \"0\"], [\"1\", \"1\", \"0\", \"1\", \"0\"], [\"1\", \"1\", \"0\", \"0\", \"0\"], [\"0\", \"0\", \"0\", \"0\", \"0\"]]\nprint(Solution().numIslands(grid))   # expected: 1\n",
+  "exp": "1"
+ },
+ "733": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def floodFill(self, image: List[List[int]], sr: int, sc: int, color: int) -> List[List[int]]:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().floodFill([[1, 1, 1], [1, 1, 0], [1, 0, 1]], 1, 1, 2))   # expected: [[2, 2, 2], [2, 2, 0], [2, 0, 1]]\n",
+  "exp": "[[2, 2, 2], [2, 2, 0], [2, 0, 1]]"
+ },
+ "1971": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def validPath(self, n: int, edges: List[List[int]], source: int, destination: int) -> bool:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().validPath(3, [[0, 1], [1, 2], [2, 0]], 0, 2))   # expected: True\n",
+  "exp": "True"
+ },
+ "55": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def canJump(self, nums: List[int]) -> bool:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().canJump([2, 3, 1, 1, 4]))   # expected: True\n",
+  "exp": "True"
+ },
+ "435": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def eraseOverlapIntervals(self, intervals: List[List[int]]) -> int:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().eraseOverlapIntervals([[1, 2], [2, 3], [3, 4], [1, 3]]))   # expected: 1\n",
+  "exp": "1"
+ },
+ "70": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def climbStairs(self, n: int) -> int:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().climbStairs(3))   # expected: 3\n",
+  "exp": "3"
+ },
+ "198": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def rob(self, nums: List[int]) -> int:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().rob([1, 2, 3, 1]))   # expected: 4\n",
+  "exp": "4"
+ },
+ "322": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def coinChange(self, coins: List[int], amount: int) -> int:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().coinChange([1, 2, 5], 11))   # expected: 3\n",
+  "exp": "3"
+ },
+ "62": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def uniquePaths(self, m: int, n: int) -> int:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().uniquePaths(3, 7))   # expected: 28\n",
+  "exp": "28"
+ },
+ "1143": {
+  "code": "from typing import List, Optional\nimport collections, heapq, bisect, itertools, math, functools\nfrom collections import Counter, defaultdict, deque\nfrom functools import cache\n\nclass Solution:\n    def longestCommonSubsequence(self, text1: str, text2: str) -> int:\n        # write your solution here\n        pass\n\n\n# test: LeetCode's first example\nprint(Solution().longestCommonSubsequence(\"abcde\", \"ace\"))   # expected: 3\n",
+  "exp": "3"
+ }
+}
