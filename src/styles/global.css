@@ -158,12 +158,18 @@ select { flex: 1; min-width: 0; max-width: 100%; padding: 10px 12px; font-weight
 .foot button:hover { border-color: var(--accent); }
 .foot button.danger { color: var(--bad); border-color: var(--bad); }
 
-@media (max-width: 520px) {
-  .row { flex-wrap: wrap; }
-  .row .tag, .row .mini { margin-left: 36px; }
-  .row .mini + .mini { margin-left: 0; }
-  h1 { display: flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 700; margin: 0; letter-spacing: -.01em; }
+@media (max-width: 640px) {
+  body { padding: 14px 14px 32px; }
+  h2 { font-size: 22px; }
+  .grid2 { grid-template-columns: 1fr; }
+  .sec-b { padding-left: 0; }
+  .row { flex-wrap: wrap; row-gap: 4px; }
+  .row label { flex: 1 1 100%; }
+  .row .txt { overflow-wrap: break-word; }
+  .row .tag { margin-left: 27px; }
+  .phases { grid-template-columns: 1fr; }
   .timer { margin-left: 0; }
+  .foot { flex-direction: column; align-items: flex-start; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 

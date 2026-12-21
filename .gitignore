@@ -4,5 +4,6 @@ dist
 .env.local
 .env.*.local
 .vercel
+.firebase
 *.log
 .DS_Store
